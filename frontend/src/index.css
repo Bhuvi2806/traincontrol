@@ -1,0 +1,156 @@
+:root {
+  font-family: 'Consolas', 'Courier New', monospace; /* Monospaced for technical feel */
+  line-height: 1.4;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #94a3b8; /* Slate 400 */
+  background-color: #020617; /* Very dark blue/black slate */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden; /* App takes exactly viewport height */
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Inter', system-ui, Avenir, sans-serif;
+  color: #e2e8f0; /* Slate 200 */
+  margin-top: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Utility classes */
+.panel {
+  background-color: #0f172a; /* Slate 900 */
+  border: 1px solid #1e293b; /* Slate 800 */
+  border-radius: 4px;
+}
+
+.card {
+  background-color: #1e293b; 
+  border: 1px solid #334155;
+  border-radius: 4px;
+}
+
+.btn {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  color: #cbd5e1;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.btn:hover {
+  background-color: #334155;
+  border-color: #475569;
+  color: #fff;
+}
+
+.btn.primary {
+  background-color: #0284c7; /* Cyan/blue */
+  border-color: #0ea5e9;
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background-color: #0369a1;
+  border-color: #0284c7;
+}
+
+.btn.danger {
+  background-color: #9f1239;
+  color: white;
+  border-color: #be123c;
+}
+.btn.danger:hover {
+  background-color: #be123c;
+}
+
+.btn-icon {
+  padding: 2px;
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+}
+.btn-icon:hover {
+  color: #e2e8f0;
+}
+
+.text-dim {
+  color: #64748b; /* Slate 500 */
+}
+
+.text-highlight {
+  color: #38bdf8; /* Light blue/cyan */
+}
+
+.text-danger {
+  color: #f43f5e;
+}
+
+/* Map Grid background */
+.map-grid {
+  background-image: 
+    linear-gradient(#1e293b 1px, transparent 1px),
+    linear-gradient(90deg, #1e293b 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: center center;
+}
+
+/* Inputs */
+input[type="number"] {
+  background: #020617;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  padding: 2px 4px;
+  border-radius: 2px;
+  width: 40px;
+  font-family: 'Consolas', monospace;
+  font-size: 12px;
+  text-align: right;
+}
+
+input[type="number"]:focus {
+  outline: 1px solid #38bdf8;
+  border-color: #38bdf8;
+}
